@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Rebuild the hg19 and approximate hg38 MGI V5 BED files from UCSC sources.
 # Requires: curl, bigBedToBed, liftOver, awk, sort.
-# NOTE: not run end to end by the author. Compare results with CHECKSUMS.txt.
+# Run end to end once on macOS (bioconda liftOver). hg19 md5 reproduced; hg38 md5 may vary
+# with the liftOver version. Compare counts and sizes with CHECKSUMS.txt.
 set -euo pipefail
 
 BB=MGI_Exome_Capture_V5.bb

@@ -1,12 +1,17 @@
-# Values from the author's run. Compare after running make_hg38.sh.
-# Only the first and last lines are meant to be reproducible. The hg38 raw file
-# differs by tool (the UCSC web tool adds extra columns), so it is not listed.
+# Values from the author's runs. Compare after running make_hg38.sh.
 # md5  regions  file
-2ce1c0b712d327d29359a44c072ea567  211857  MGI_Exome_Capture_V5.hg19.bed   (bigBedToBed output of the UCSC table)
-2b0dec4a6c7ce71fac43205fe4cc9bda  211379  MGI_Exome_Capture_V5.hg38.lifted.merged.bed
 
+# hg19 (reproduced exactly on a second machine)
+2ce1c0b712d327d29359a44c072ea567  211857  MGI_Exome_Capture_V5.hg19.bed   (bigBedToBed output of the UCSC table)
 hg19 total: 69,076,550 bp
+
+# hg38, command-line run of make_hg38.sh (macOS, bioconda liftOver, -multiple)
+05f30a7943fe9ea54f34fda62b0ded6d  211388  MGI_Exome_Capture_V5.hg38.lifted.merged.bed
+hg38 merged total: 69,323,579 bp   | unmapped regions: 163   | raw lifted lines: 211,703
+
+# hg38, earlier run with the UCSC LiftOver web tool (not reproduced by the script)
+2b0dec4a6c7ce71fac43205fe4cc9bda  211379  (same file name)
 hg38 merged total: 69,323,066 bp
 
+# The hg38 md5 depends on the liftOver version and settings. Use counts and total size to compare.
 # If the UCSC table has been updated since 2021-01-05, the hg19 md5 and counts may differ.
-# A different liftOver or chain-file version can also change the hg38 numbers.
