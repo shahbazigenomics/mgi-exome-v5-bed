@@ -1,0 +1,9 @@
+# Values from the author's run. hg19 = UCSC table converted with bigBedToBed (md5 of that text output).
+# hg38 raw = UCSC LiftOver web tool output (5 columns). hg38 merged = raw, primary contigs, 3 columns, merged.
+# md5  regions  file
+2ce1c0b712d327d29359a44c072ea567  211857  MGI_Exome_Capture_V5.hg19.bed
+c96af82fbfc585448416fc231e4d4cfa  211673  hg38.raw.bed (web tool output)
+2b0dec4a6c7ce71fac43205fe4cc9bda  211379  MGI_Exome_Capture_V5.hg38.lifted.merged.bed
+
+hg19 total: 69,076,550 bp
+hg38 merged total: 69,323,066 bp
