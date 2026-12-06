@@ -13,5 +13,9 @@ hg38 merged total: 69,323,579 bp   | unmapped regions: 163   | raw lifted lines:
 2b0dec4a6c7ce71fac43205fe4cc9bda  211379  (same file name)
 hg38 merged total: 69,323,066 bp
 
+# Cross-check: the web-tool hg38 file merged with ALL contigs kept (alt/random included) totals
+# 69,335,731 bp, identical to the target size published for MGI Easy Exome Capture V5
+# (Southampton 2025 comparison, https://eprints.soton.ac.uk/505280/).
+
 # The hg38 md5 depends on the liftOver version and settings. Use counts and total size to compare.
 # If the UCSC table has been updated since 2021-01-05, the hg19 md5 and counts may differ.

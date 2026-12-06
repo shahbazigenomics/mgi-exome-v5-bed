@@ -32,7 +32,9 @@ bash make_hg38.sh
 
 ## Expected values (from the author's run)
 
-See `CHECKSUMS.txt`. The hg38 total after merging was 69.32 Mb. An independent 2025 comparison of exome kits (University of Southampton, https://eprints.soton.ac.uk/505280/) reports a V5 target size of 69,335,731 bp. This is close but is not proof that the two files are the same design. Check that reference before relying on it.
+See `CHECKSUMS.txt`. The hg38 files from `make_hg38.sh` total about 69.32 Mb after dropping alt/random/unplaced contigs and merging.
+
+**Cross-check with a published value.** An independent 2025 comparison of exome kits (University of Southampton, https://eprints.soton.ac.uk/505280/) lists "Easy Exome Capture V5" (MGI) with a target size of **69,335,731 bp**. The UCSC LiftOver web-tool hg38 file, merged with all contigs kept (including alt/random), totals exactly **69,335,731 bp**, the same figure to the base. The files made by `make_hg38.sh` are slightly smaller only because they drop alt/random/unplaced contigs. This supports that the UCSC table is the same V5 design the paper used. It does **not** show that the file is an official MGI file: the paper says its BED files came from the manufacturer's website or a data-sharing contact, and its authors may have produced the hg38 coordinates the same way.
 
 ## Sources
 
