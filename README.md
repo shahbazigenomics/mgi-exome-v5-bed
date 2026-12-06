@@ -39,3 +39,7 @@ See `CHECKSUMS.txt`. The hg38 total after merging was 69.32 Mb. An independent 2
 - UCSC Table Browser, database hg19, track Exome Probesets, table `MGI_Exome_Capture_V5`
 - UCSC LiftOver, chain file `hg19ToHg38.over.chain.gz`
 - MGI product page: MGIEasy Exome Capture V5 Probe Set (stated design size 69 Mb)
+
+## Licence
+
+The README and `make_hg38.sh` are released under the MIT licence (see `LICENSE`). The licence covers only the text and script in this repository. It does **not** cover the MGI probe design or UCSC data that the script downloads; those remain under their owners' terms.
